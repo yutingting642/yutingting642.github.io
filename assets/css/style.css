@@ -1313,11 +1313,11 @@ main {
 
 .post-body h2 span {
   font-size: 13px;
+  line-height: 1.1;
   color: var(--cinnabar);
   letter-spacing: 0.1em;
   border: 1px solid color-mix(in srgb, var(--cinnabar) 35%, transparent);
-  padding: 2px 8px;
-  line-height: 1.5;
+  padding: 3px 8px;
 }
 
 .post-body blockquote {
@@ -1544,9 +1544,10 @@ main {
 
 .about-body h2 span {
   font-size: 12.5px;
+  line-height: 1.1;
   color: var(--cinnabar);
   border: 1px solid color-mix(in srgb, var(--cinnabar) 35%, transparent);
-  padding: 2px 8px;
+  padding: 3px 8px;
 }
 
 .likes {
