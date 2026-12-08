@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>墨庐</title>
+    <link>https://yutingting642.github.io/</link>
+    <description>半窗竹影，一砚秋声。随笔、尺牍、茶事与市井旧闻。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Sat, 28 Nov 2026 09:00:00 +0800</lastBuildDate>
+    <atom:link href="https://yutingting642.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>听雨</title>
+      <link>https://yutingting642.github.io/posts/listening-to-rain.html</link>
+      <guid isPermaLink="true">https://yutingting642.github.io/posts/listening-to-rain.html</guid>
+      <pubDate>Sat, 28 Nov 2026 09:00:00 +0800</pubDate>
+      <category>随笔</category>
+      <description>夜雨是旧友，不请自来。它落在瓦上，像谁在檐下翻一本旧书，翻得很慢，很轻。</description>
+    </item>
+    <item>
+      <title>山中寄友</title>
+      <link>https://yutingting642.github.io/posts/letter-from-the-mountain.html</link>
+      <guid isPermaLink="true">https://yutingting642.github.io/posts/letter-from-the-mountain.html</guid>
+      <pubDate>Fri, 16 Oct 2026 09:00:00 +0800</pubDate>
+      <category>尺牍</category>
+      <description>山里的秋天来得早。我在窗前坐了一下午，看云从这座山移到那座山，忽然想起你。</description>
+    </item>
+    <item>
+      <title>煮茶记</title>
+      <link>https://yutingting642.github.io/posts/brewing-tea.html</link>
+      <guid isPermaLink="true">https://yutingting642.github.io/posts/brewing-tea.html</guid>
+      <pubDate>Mon, 07 Sep 2026 09:00:00 +0800</pubDate>
+      <category>茶事</category>
+      <description>炭火将熄未熄的时候，茶最好。人也是一样，将老未老，话最真。</description>
+    </item>
+    <item>
+      <title>城南旧书摊</title>
+      <link>https://yutingting642.github.io/posts/old-bookstall.html</link>
+      <guid isPermaLink="true">https://yutingting642.github.io/posts/old-bookstall.html</guid>
+      <pubDate>Sun, 21 Jun 2026 09:00:00 +0800</pubDate>
+      <category>市井</category>
+      <description>城南的旧书摊在老槐树下，摆了二十多年。摊主姓周，人称周三，其实他排行老四。</description>
+    </item>
+  </channel>
+</rss>

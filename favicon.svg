@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="墨庐">
+  <rect width="64" height="64" rx="5" fill="#a0342a"/>
+  <rect x="4.5" y="4.5" width="55" height="55" rx="2" fill="none" stroke="#fff7ea" stroke-opacity=".5" stroke-width="1.6"/>
+  <text x="32" y="45" font-family="KaiTi, STKaiti, Kaiti SC, serif" font-size="37" fill="#fff7ea" text-anchor="middle">墨</text>
+</svg>
